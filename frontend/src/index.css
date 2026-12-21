@@ -1,0 +1,154 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans Thai', ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #eef4fd;
+  --color-brand-100: #d9e6fb;
+  --color-brand-500: #2f74d8;
+  --color-brand-600: #0b5ccf;
+  --color-brand-700: #0a4fb3;
+  --color-ink: #1f2937;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  @apply bg-slate-100 text-ink antialiased;
+}
+
+@layer components {
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition
+    disabled:cursor-not-allowed disabled:opacity-50;
+}
+.btn-primary {
+  @apply bg-brand-600 text-white hover:bg-brand-700;
+}
+.btn-secondary {
+  @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-50;
+}
+.btn-danger {
+  @apply bg-red-600 text-white hover:bg-red-700;
+}
+.btn-ghost {
+  @apply text-slate-600 hover:bg-slate-100;
+}
+.input {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm outline-none focus:border-brand-500 focus:ring-2 focus:ring-brand-100;
+}
+.card {
+  @apply rounded-xl border border-slate-200 bg-white shadow-sm;
+}
+.label {
+  @apply mb-1 block text-xs font-medium text-slate-600;
+}
+.table-std {
+  @apply w-full text-sm;
+}
+.table-std th {
+  @apply sticky top-0 z-10 border-b border-slate-200 bg-slate-50 px-3 py-2 text-left text-xs font-semibold text-slate-600;
+}
+.table-std td {
+  @apply border-b border-slate-100 px-3 py-1.5;
+}
+
+/* ---------- Excel-like grid ---------- */
+.sheet {
+  font-family: 'IBM Plex Sans Thai', Tahoma, sans-serif;
+  font-size: 12px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  user-select: none;
+}
+.sheet td,
+.sheet th {
+  border-right: 1px solid #d4d7dc;
+  border-bottom: 1px solid #d4d7dc;
+  height: 24px;
+  padding: 0 4px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.sheet td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.sheet td.formula {
+  color: #1f2937;
+}
+.sheet td.ro {
+  color: #4b5563;
+}
+.sheet td.err {
+  color: #b91c1c;
+  font-weight: 600;
+}
+.sheet td.neg {
+  color: #b91c1c;
+}
+.sheet td.sel {
+  background-image: linear-gradient(rgba(11, 92, 207, 0.14), rgba(11, 92, 207, 0.14));
+}
+.sheet td.active {
+  outline: 2px solid #0b5ccf;
+  outline-offset: -2px;
+}
+.sheet td.match {
+  box-shadow: inset 0 0 0 2px #f59e0b;
+}
+.sheet td.dirty::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  border-left: 6px solid transparent;
+  border-top: 6px solid #10b981;
+}
+.sheet td {
+  position: relative;
+}
+.fill-handle {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: 7px;
+  height: 7px;
+  background: #0b5ccf;
+  border: 1px solid white;
+  cursor: crosshair;
+  z-index: 5;
+}
+.sheet input.cell-editor {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #0b5ccf;
+  padding: 0 3px;
+  font: inherit;
+  outline: none;
+  background: white;
+  z-index: 6;
+}
+.col-resizer {
+  position: absolute;
+  right: -3px;
+  top: 0;
+  width: 6px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 4;
+}
+.col-resizer:hover {
+  background: rgba(11, 92, 207, 0.35);
+}
+}

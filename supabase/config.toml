@@ -1,0 +1,5 @@
+project_id = "input-balance-supply"
+
+[functions.manage-users]
+# Called before anyone can log in (first-admin bootstrap); the function checks the caller's JWT itself.
+verify_jwt = false

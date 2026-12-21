@@ -1,0 +1,776 @@
+{
+ "products": [
+  {
+   "row": 9,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มเนื้อสะโพก",
+   "key": "กลุ่มเนื้อสะโพก(กลุ่มเนื้อสะโพก)",
+   "isHead": true,
+   "headRow": 9,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 10,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มเนื้อสะโพก",
+   "key": "กลุ่มเนื้อสะโพก WIP(กลุ่มเนื้อสะโพก)",
+   "isHead": false,
+   "headRow": 9,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 11,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มเนื้อไหล่",
+   "key": "กลุ่มเนื้อไหล่(กลุ่มเนื้อไหล่)",
+   "isHead": true,
+   "headRow": 11,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 12,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มเนื้อไหล่",
+   "key": "กลุ่มเนื้อไหล่ WIP(กลุ่มเนื้อไหล่)",
+   "isHead": false,
+   "headRow": 11,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 13,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันนอก",
+   "key": "กลุ่มสันนอก(กลุ่มสันนอก)",
+   "isHead": true,
+   "headRow": 13,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 14,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันนอก",
+   "key": "กลุ่มสันนอก WIP(กลุ่มสันนอก)",
+   "isHead": false,
+   "headRow": 13,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 15,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันนอก",
+   "key": "กลุ่มสันนอก(พอร์คช็อพ)(กลุ่มสันนอก)",
+   "isHead": false,
+   "headRow": 13,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 16,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันใน",
+   "key": "กลุ่มสันใน(กลุ่มสันใน)",
+   "isHead": true,
+   "headRow": 16,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 17,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันใน",
+   "key": "กลุ่มสันใน WIP(กลุ่มสันใน)",
+   "isHead": false,
+   "headRow": 16,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 18,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันคอ",
+   "key": "กลุ่มสันคอ(กลุ่มสันคอ)",
+   "isHead": true,
+   "headRow": 18,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 19,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสันคอ",
+   "key": "กลุ่มสันคอ WIP(กลุ่มสันคอ)",
+   "isHead": false,
+   "headRow": 18,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 20,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสามชั้น",
+   "key": "กลุ่มสามชั้น(กลุ่มสามชั้น)",
+   "isHead": true,
+   "headRow": 20,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 21,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสามชั้น",
+   "key": "กลุ่มสามชั้น WIP(กลุ่มสามชั้น)",
+   "isHead": false,
+   "headRow": 20,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 22,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสามชั้น",
+   "key": "กลุ่มสามชั้น XL(กลุ่มสามชั้น)",
+   "isHead": false,
+   "headRow": 20,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 23,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มสามชั้น",
+   "key": "กลุ่มสามชั้นลอกหนัง(กลุ่มสามชั้น)",
+   "isHead": false,
+   "headRow": 20,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 24,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มซี่โครง",
+   "key": "กลุ่มซี่โครง(กลุ่มซี่โครง)",
+   "isHead": true,
+   "headRow": 24,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 25,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มซี่โครง",
+   "key": "กลุ่มซี่โครง(หั่น, ตัด, สไลด์)(กลุ่มซี่โครง)",
+   "isHead": false,
+   "headRow": 24,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 26,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มซี่โครง",
+   "key": "กลุ่มซี่โครงอ่อน(กลุ่มซี่โครง)",
+   "isHead": false,
+   "headRow": 24,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 27,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มคอหมูย่าง",
+   "key": "กลุ่มคอหมูย่าง(กลุ่มคอหมูย่าง)",
+   "isHead": true,
+   "headRow": 27,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 28,
+   "plan8": "Main Product",
+   "plan10": "กลุ่มหมูบด",
+   "key": "กลุ่มหมูบด(กลุ่มหมูบด)",
+   "isHead": true,
+   "headRow": 28,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 29,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขาหน้า",
+   "key": "กลุ่มขาหน้า(กลุ่มขาหน้า)",
+   "isHead": true,
+   "headRow": 29,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 30,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขาหน้า",
+   "key": "กลุ่มขาหน้า WIP(กลุ่มขาหน้า)",
+   "isHead": false,
+   "headRow": 29,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 31,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขาหน้า",
+   "key": "กลุ่มขาหน้าเลาะ(กลุ่มขาหน้า)",
+   "isHead": false,
+   "headRow": 29,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 32,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขาหลัง",
+   "key": "กลุ่มขาหลัง(กลุ่มขาหลัง)",
+   "isHead": true,
+   "headRow": 32,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 33,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขาหลัง",
+   "key": "กลุ่มขาหลัง WIP(กลุ่มขาหลัง)",
+   "isHead": false,
+   "headRow": 32,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 34,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขาหลัง",
+   "key": "กลุ่มขาหลังเลาะ(กลุ่มขาหลัง)",
+   "isHead": false,
+   "headRow": 32,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 35,
+   "plan8": "By Product",
+   "plan10": "กลุ่มมันท้อง",
+   "key": "กลุ่มมันท้อง(กลุ่มมันท้อง)",
+   "isHead": true,
+   "headRow": 35,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 36,
+   "plan8": "By Product",
+   "plan10": "กลุ่มมันเปลว",
+   "key": "กลุ่มมันเปลว(กลุ่มมันเปลว)",
+   "isHead": true,
+   "headRow": 36,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 37,
+   "plan8": "By Product",
+   "plan10": "กลุ่มมันเปลว",
+   "key": "กลุ่มมันเปลว เบอร์ 1(กลุ่มมันเปลว)",
+   "isHead": false,
+   "headRow": 36,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 38,
+   "plan8": "By Product",
+   "plan10": "กลุ่มมันแข็ง",
+   "key": "กลุ่มมันแข็ง(กลุ่มมันแข็ง)",
+   "isHead": true,
+   "headRow": 38,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 39,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนังติดมัน",
+   "key": "กลุ่มหนังติดมัน(กลุ่มหนังติดมัน)",
+   "isHead": true,
+   "headRow": 39,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 40,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนังติดมัน",
+   "key": "กลุ่มมันแข็งติดหนัง(กลุ่มหนังติดมัน)",
+   "isHead": false,
+   "headRow": 39,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 41,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนังติดมัน",
+   "key": "กลุ่มหนังสะโพกติดมัน(กลุ่มหนังติดมัน)",
+   "isHead": false,
+   "headRow": 39,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 42,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนังติดมัน",
+   "key": "กลุ่มหนังสันหลังติดมัน(กลุ่มหนังติดมัน)",
+   "isHead": false,
+   "headRow": 39,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 43,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนังติดมัน",
+   "key": "กลุ่มหนังไหล่ติดมัน(กลุ่มหนังติดมัน)",
+   "isHead": false,
+   "headRow": 39,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 44,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษเนื้อ",
+   "key": "กลุ่มเศษเนื้อ(กลุ่มเศษเนื้อ)",
+   "isHead": true,
+   "headRow": 44,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 45,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษเนื้อ",
+   "key": "กลุ่มเศษเนื้อ(ชิ้นเนื้อติดกระดูก)(กลุ่มเศษเนื้อ)",
+   "isHead": false,
+   "headRow": 44,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 46,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษเนื้อ",
+   "key": "กลุ่มเศษเนื้อ(ชิ้นเนื้อหมูดี)(กลุ่มเศษเนื้อ)",
+   "isHead": false,
+   "headRow": 44,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 47,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษเนื้อ",
+   "key": "กลุ่มเศษเนื้อ(ชิ้นเนื้อหมูบด)(กลุ่มเศษเนื้อ)",
+   "isHead": false,
+   "headRow": 44,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 48,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษเนื้อ",
+   "key": "กลุ่มเศษสามชั้น(กลุ่มเศษเนื้อ)",
+   "isHead": false,
+   "headRow": 44,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 49,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนัง",
+   "key": "กลุ่มหนังหมูรวม(กลุ่มหนัง)",
+   "isHead": true,
+   "headRow": 49,
+   "trimYield": 1,
+   "yieldFgAdjOverride": 1.053
+  },
+  {
+   "row": 50,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนัง",
+   "key": "กลุ่มหนังสะโพก(กลุ่มหนัง)",
+   "isHead": false,
+   "headRow": 49,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 51,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนัง",
+   "key": "กลุ่มหนังสันหลัง(กลุ่มหนัง)",
+   "isHead": false,
+   "headRow": 49,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 52,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนัง",
+   "key": "กลุ่มหนังสามชั้น(กลุ่มหนัง)",
+   "isHead": false,
+   "headRow": 49,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 53,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหนัง",
+   "key": "กลุ่มหนังไหล่(กลุ่มหนัง)",
+   "isHead": false,
+   "headRow": 49,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 54,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกข้อ",
+   "key": "กลุ่มกระดูกข้อ(กลุ่มกระดูกข้อ)",
+   "isHead": true,
+   "headRow": 54,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 55,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกข้อ",
+   "key": "กลุ่มกระดูกขาเลาะ(กลุ่มกระดูกข้อ)",
+   "isHead": false,
+   "headRow": 54,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 56,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกซุป",
+   "key": "กลุ่มกระดูกซุป(กลุ่มกระดูกซุป)",
+   "isHead": true,
+   "headRow": 56,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 57,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกซุป",
+   "key": "กลุ่มกระดูกซุปหั่นชิ้น(กลุ่มกระดูกซุป)",
+   "isHead": false,
+   "headRow": 56,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 58,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกซุป",
+   "key": "กลุ่มกระดูกซุปหาง(กลุ่มกระดูกซุป)",
+   "isHead": false,
+   "headRow": 56,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 59,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกซุป",
+   "key": "กลุ่มกระดูกอก(กลุ่มกระดูกซุป)",
+   "isHead": false,
+   "headRow": 56,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 60,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกอ่อน",
+   "key": "กลุ่มกระดูกอ่อน(กลุ่มกระดูกอ่อน)",
+   "isHead": true,
+   "headRow": 60,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 61,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษมัน",
+   "key": "กลุ่มเศษมัน(กลุ่มเศษมัน)",
+   "isHead": true,
+   "headRow": 61,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 62,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเศษมัน",
+   "key": "กลุ่มชิ้นมันคอ(กลุ่มเศษมัน)",
+   "isHead": false,
+   "headRow": 61,
+   "trimYield": null,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 63,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหางหมู",
+   "key": "กลุ่มหางหมู(กลุ่มหางหมู)",
+   "isHead": true,
+   "headRow": 63,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 64,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกแว่น",
+   "key": "กลุ่มกระดูกแว่น(กลุ่มกระดูกแว่น)",
+   "isHead": true,
+   "headRow": 64,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 65,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระดูกใบพาย",
+   "key": "กลุ่มกระดูกใบพาย(กลุ่มกระดูกใบพาย)",
+   "isHead": true,
+   "headRow": 65,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 66,
+   "plan8": "By Product",
+   "plan10": "กลุ่มไส้ตัน",
+   "key": "กลุ่มไส้ตัน(กลุ่มไส้ตัน)",
+   "isHead": true,
+   "headRow": 66,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 67,
+   "plan8": "By Product",
+   "plan10": "กลุ่มไส้ใหญ่",
+   "key": "กลุ่มไส้ใหญ่(กลุ่มไส้ใหญ่)",
+   "isHead": true,
+   "headRow": 67,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 68,
+   "plan8": "By Product",
+   "plan10": "กลุ่มไส้ขม",
+   "key": "กลุ่มไส้ขม(กลุ่มไส้ขม)",
+   "isHead": true,
+   "headRow": 68,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 69,
+   "plan8": "By Product",
+   "plan10": "กลุ่มไส้อ่อน",
+   "key": "กลุ่มไส้อ่อน(กลุ่มไส้อ่อน)",
+   "isHead": true,
+   "headRow": 69,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 70,
+   "plan8": "By Product",
+   "plan10": "กลุ่มกระเพาะ",
+   "key": "กลุ่มกระเพาะ(กลุ่มกระเพาะ)",
+   "isHead": true,
+   "headRow": 70,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 71,
+   "plan8": "By Product",
+   "plan10": "กลุ่มม้าม",
+   "key": "กลุ่มม้าม(กลุ่มม้าม)",
+   "isHead": true,
+   "headRow": 71,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 72,
+   "plan8": "By Product",
+   "plan10": "กลุ่มไต",
+   "key": "กลุ่มไต(กลุ่มไต)",
+   "isHead": true,
+   "headRow": 72,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 73,
+   "plan8": "By Product",
+   "plan10": "กลุ่มตับ",
+   "key": "กลุ่มตับ(กลุ่มตับ)",
+   "isHead": true,
+   "headRow": 73,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 74,
+   "plan8": "By Product",
+   "plan10": "กลุ่มขั้วตับ",
+   "key": "กลุ่มขั้วตับ(กลุ่มขั้วตับ)",
+   "isHead": true,
+   "headRow": 74,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 75,
+   "plan8": "By Product",
+   "plan10": "กลุ่มปอด",
+   "key": "กลุ่มปอด(กลุ่มปอด)",
+   "isHead": true,
+   "headRow": 75,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 76,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหัวใจ",
+   "key": "กลุ่มหัวใจ(กลุ่มหัวใจ)",
+   "isHead": true,
+   "headRow": 76,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 77,
+   "plan8": "By Product",
+   "plan10": "กลุ่มมันไส้",
+   "key": "กลุ่มมันไส้(กลุ่มมันไส้)",
+   "isHead": true,
+   "headRow": 77,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 78,
+   "plan8": "By Product",
+   "plan10": "กลุ่มอื่นๆBy",
+   "key": "กลุ่มอื่นๆBy(กลุ่มอื่นๆBy)",
+   "isHead": true,
+   "headRow": 78,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 79,
+   "plan8": "By Product",
+   "plan10": "กลุ่มเครื่องในชุด",
+   "key": "กลุ่มเครื่องในชุด(กลุ่มเครื่องในชุด)",
+   "isHead": true,
+   "headRow": 79,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 80,
+   "plan8": "By Product",
+   "plan10": "กลุ่มหัวหมู",
+   "key": "กลุ่มหัวหมู(กลุ่มหัวหมู)",
+   "isHead": true,
+   "headRow": 80,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  },
+  {
+   "row": 81,
+   "plan8": "By Product",
+   "plan10": "กลุ่มลิ้นหมู",
+   "key": "กลุ่มลิ้นหมู(กลุ่มลิ้นหมู)",
+   "isHead": true,
+   "headRow": 81,
+   "trimYield": 1,
+   "yieldFgAdjOverride": null
+  }
+ ],
+ "transformRules": [
+  {
+   "target": "กลุ่มหมูบด(กลุ่มหมูบด)",
+   "source": "กลุ่มเนื้อสะโพก(กลุ่มเนื้อสะโพก)",
+   "factor": 1.0
+  },
+  {
+   "target": "กลุ่มหมูบด(กลุ่มหมูบด)",
+   "source": "กลุ่มเนื้อไหล่(กลุ่มเนื้อไหล่)",
+   "factor": 1.0
+  },
+  {
+   "target": "กลุ่มหมูบด(กลุ่มหมูบด)",
+   "source": "กลุ่มเศษเนื้อ(กลุ่มเศษเนื้อ)",
+   "factor": 1.0
+  },
+  {
+   "target": "กลุ่มหมูบด(กลุ่มหมูบด)",
+   "source": "กลุ่มเศษมัน(กลุ่มเศษมัน)",
+   "factor": 1.0
+  },
+  {
+   "target": "กลุ่มขาหน้า(กลุ่มขาหน้า)",
+   "source": "กลุ่มขาหลัง(กลุ่มขาหลัง)",
+   "factor": 1.0
+  },
+  {
+   "target": "กลุ่มมันแข็ง(กลุ่มมันแข็ง)",
+   "source": "กลุ่มหนังติดมัน(กลุ่มหนังติดมัน)",
+   "factor": 0.6
+  },
+  {
+   "target": "กลุ่มหนังหมูรวม(กลุ่มหนัง)",
+   "source": "กลุ่มหนังติดมัน(กลุ่มหนังติดมัน)",
+   "factor": 0.4
+  }
+ ],
+ "calcParams": {
+  "recommend_anchor_product": "กลุ่มเนื้อสะโพก(กลุ่มเนื้อสะโพก)",
+  "recommend_grind_factor": 0.65,
+  "recommend_grind_product": "กลุ่มหมูบด(กลุ่มหมูบด)"
+ }
+}

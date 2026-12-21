@@ -1,0 +1,12 @@
+.env.local
+.env
+.env.*
+!.env.example
+node_modules
+dist
+*.log
+supabase/.temp/
+supabase/.branches/
+~$*
+# Source Excel files contain business data; extracted fixtures/seeds are committed instead
+1. INput to Create/
