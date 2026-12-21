@@ -29,7 +29,7 @@ interface Item {
   message?: string;
 }
 
-export default function ImportExport() {
+export default function ImportExport({ mode }: { mode: 'import' | 'export' }) {
   const { week, factory, factories } = useWeekFactoryParams();
   const { data: masters } = useMasters();
   const { isCentral } = useAuth();
@@ -160,12 +160,17 @@ export default function ImportExport() {
 
   return (
     <div className="space-y-5">
-      <PageHeader title="Import / Export" subtitle="นำเข้า BSM020 และไฟล์ Template จาก Excel (ตรวจสอบก่อนนำเข้า) · ส่งออกไฟล์ Template / BSM020 สำหรับอัปโหลด" />
+      {mode === 'import' ? (
+        <PageHeader title="Import BSM020" subtitle="นำเข้า BSM020 (และไฟล์ Template เดิม) จาก Excel · ตรวจสอบก่อนนำเข้า" />
+      ) : (
+        <PageHeader title="Export" subtitle="ส่งออกไฟล์ Template / BSM020 สำหรับอัปโหลด" />
+      )}
       <div className="flex flex-wrap items-center gap-2">
         <WeekSelect withFactory allowAllFactories />
         {week?.status === 'closed' && <span className="text-sm text-slate-600">🔒 รอบนี้ปิดแล้ว — นำเข้าได้เฉพาะ Admin / โรงงานที่เปิดสิทธิ์ย้อนหลัง</span>}
       </div>
 
+      {mode === 'import' && (<>
       <div className="grid gap-4 md:grid-cols-2">
         <div className="card p-4">
           <h2 className="font-semibold">1. นำเข้า BSM020_BalanceSupply</h2>
@@ -258,9 +263,11 @@ export default function ImportExport() {
           </table>
         </div>
       )}
+      </>)}
 
+      {mode === 'export' && (
       <div className="card p-4">
-        <h2 className="mb-1 font-semibold">3. ส่งออก (Export)</h2>
+        <h2 className="mb-1 font-semibold">ส่งออก (Export)</h2>
         <p className="mb-3 text-sm text-slate-600">
           ไฟล์ Template คงโครงสร้างชีท สูตร รูปแบบ สี และ Data Validation ของ Template_Supply_Wk (คำนวณซ้ำใน Excel ได้) · ไฟล์ BSM020 คือไฟล์ที่ใส่ SUPPLY_FOR_DOMESTIC / TRANSFORM / BUFFER แล้ว พร้อมอัปโหลดเข้าโปรแกรม
         </p>
@@ -279,6 +286,7 @@ export default function ImportExport() {
         </div>
         <p className="mt-2 text-xs text-slate-500">Master Data ส่งออก/นำเข้าได้ที่เมนู Master Management</p>
       </div>
+      )}
 
       <Modal open={!!view} title={view?.file.name ?? ''} onClose={() => setView(null)} wide>
         {view && <ItemDetail it={view} />}

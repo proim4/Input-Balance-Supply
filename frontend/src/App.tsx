@@ -3,7 +3,6 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
 import { Spinner } from './components/ui';
 import { useAuth } from './hooks/useAuth';
-import Login from './pages/Login';
 
 const Dashboard = lazy(() => import('./pages/Dashboard'));
 const InputSupply = lazy(() => import('./pages/InputSupply'));
@@ -11,13 +10,12 @@ const FactoryOverview = lazy(() => import('./pages/FactoryOverview'));
 const MasterManagement = lazy(() => import('./pages/MasterManagement'));
 const ImportExport = lazy(() => import('./pages/ImportExport'));
 const DataHistory = lazy(() => import('./pages/DataHistory'));
-const UserManagement = lazy(() => import('./pages/UserManagement'));
 const Settings = lazy(() => import('./pages/Settings'));
 
 function Guard({ children, need }: { children: ReactNode; need?: 'admin' | 'central' }) {
   const { session, profile, loading, isAdmin, isCentral, signOut } = useAuth();
   if (loading) return <Spinner />;
-  if (!session) return <Navigate to="/login" replace />;
+  if (!session) return <Spinner label="กำลังเชื่อมต่อระบบ..." />;
   if (!profile) return <Spinner label="กำลังโหลดข้อมูลผู้ใช้..." />;
   if (profile.status !== 'active')
     return (
@@ -37,7 +35,7 @@ export default function App() {
   return (
     <Suspense fallback={<Spinner />}>
       <Routes>
-        <Route path="/login" element={<Login />} />
+        <Route path="/login" element={<Navigate to="/" replace />} />
         <Route
           element={
             <Guard>
@@ -45,13 +43,15 @@ export default function App() {
             </Guard>
           }
         >
-          <Route index element={<Dashboard />} />
+          <Route index element={<Navigate to="/import" replace />} />
+          <Route path="import" element={<ImportExport mode="import" />} />
           <Route path="input" element={<InputSupply />} />
+          <Route path="export" element={<ImportExport mode="export" />} />
+          <Route path="dashboard" element={<Dashboard />} />
           <Route path="overview" element={<FactoryOverview />} />
           <Route path="masters" element={<Guard need="central"><MasterManagement /></Guard>} />
-          <Route path="import-export" element={<ImportExport />} />
+          <Route path="import-export" element={<Navigate to="/import" replace />} />
           <Route path="history" element={<DataHistory />} />
-          <Route path="users" element={<Guard need="admin"><UserManagement /></Guard>} />
           <Route path="settings" element={<Guard need="central"><Settings /></Guard>} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

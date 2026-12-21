@@ -1,6 +1,6 @@
 import type { Session } from '@supabase/supabase-js';
 import { createContext, type ReactNode, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { supabase } from '../lib/supabase';
+import { supabase, usernameToEmail } from '../lib/supabase';
 import type { Profile } from '../types/db';
 
 const SCOPE_KEY = 'ibs.scope';
@@ -26,12 +26,23 @@ interface AuthState {
 
 const Ctx = createContext<AuthState | null>(null);
 
-function readScope(): Scope {
-  try {
-    return JSON.parse(sessionStorage.getItem(SCOPE_KEY) ?? '') as Scope;
-  } catch {
-    return { regions: [], factoryIds: [] };
+const SHARED_USERNAME = (import.meta.env.VITE_SHARED_USERNAME as string | undefined) ?? 'shared';
+const SHARED_PASSWORD = import.meta.env.VITE_SHARED_PASSWORD as string | undefined;
+
+async function signInShared(): Promise<Session | null> {
+  if (!SHARED_PASSWORD) {
+    console.error('Missing VITE_SHARED_PASSWORD');
+    return null;
   }
+  const { data, error } = await supabase.auth.signInWithPassword({ email: usernameToEmail(SHARED_USERNAME), password: SHARED_PASSWORD });
+  if (error) console.error(error);
+  return data.session;
+}
+
+// No login screen any more, so the scope is always every factory.
+function readScope(): Scope {
+  sessionStorage.removeItem(SCOPE_KEY);
+  return { regions: [], factoryIds: [] };
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -57,13 +68,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     supabase.auth.getSession().then(async ({ data }) => {
-      setSession(data.session);
-      await loadProfile(data.session);
+      let s = data.session;
+      // No login screen: sign in to the shared account automatically.
+      if (!s) s = await signInShared();
+      setSession(s);
+      await loadProfile(s);
       setLoading(false);
     });
     const { data: sub } = supabase.auth.onAuthStateChange((event, s) => {
       setSession(s);
       if (event === 'SIGNED_IN' || event === 'SIGNED_OUT' || event === 'USER_UPDATED') void loadProfile(s);
+      if (event === 'SIGNED_OUT') void signInShared();
     });
     return () => sub.subscription.unsubscribe();
   }, [loadProfile]);

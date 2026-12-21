@@ -575,7 +575,7 @@ export default function InputSupply() {
             <button className="flex items-center gap-1 hover:underline" onClick={() => setShowIssues((s) => !s)}>
               Validation <ValidationBadge v={counts.error ? 'error' : counts.warning ? 'warning' : 'pass'} errors={counts.error} warnings={counts.warning} />
             </button>
-            <span>BSM020: {bundle.bsm020.length ? `${bundle.bsm020.length} แถว` : <Link className="text-red-600 underline" to={`/import-export?week=${week.id}&factory=${factory.id}`}>ยังไม่นำเข้า</Link>}</span>
+            <span>BSM020: {bundle.bsm020.length ? `${bundle.bsm020.length} แถว` : <Link className="text-red-600 underline" to={`/import?week=${week.id}&factory=${factory.id}`}>ยังไม่นำเข้า</Link>}</span>
             <span className="text-slate-400">version {version}</span>
           </div>
         )}
