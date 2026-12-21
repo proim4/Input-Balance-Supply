@@ -26,6 +26,10 @@ function Check({ checked, onChange, label, pill }: { checked: boolean; onChange:
   );
 }
 
+// First-admin setup on the login screen (banner + display name + "สร้าง Admin").
+// Hidden for now at the user's request; set to true to bring it back.
+const FIRST_ADMIN_SETUP = false;
+
 export default function Login() {
   const { session, profile, setScope, loading } = useAuth();
   const navigate = useNavigate();
@@ -40,7 +44,9 @@ export default function Login() {
   const { data: hasAdmin } = useQuery({
     queryKey: ['has_any_admin'],
     queryFn: async () => (await supabase.rpc('has_any_admin')).data as boolean,
+    enabled: FIRST_ADMIN_SETUP,
   });
+  const firstRun = FIRST_ADMIN_SETUP && hasAdmin === false;
   const { data: regionList = [] } = useQuery({
     queryKey: ['login_regions'],
     queryFn: async () => ((await supabase.rpc('login_region_list')).data ?? []) as { code: string; name: string }[],
@@ -66,7 +72,7 @@ export default function Login() {
     setErr('');
     setBusy(true);
     try {
-      if (hasAdmin === false) {
+      if (firstRun) {
         await manageUsers({ action: 'bootstrap', username, password, display_name: displayName || null });
       }
       const { error } = await supabase.auth.signInWithPassword({ email: usernameToEmail(username), password });
@@ -92,7 +98,7 @@ export default function Login() {
           <p className="text-sm text-slate-500">ระบบกรอก Supply รายสัปดาห์ · 25 โรงงาน</p>
         </div>
 
-        {hasAdmin === false && (
+        {firstRun && (
           <div className="mb-4 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-800">
             ยังไม่มีผู้ดูแลระบบ — บัญชีที่สร้างตอนนี้จะเป็น <b>Admin</b> คนแรก
           </div>
@@ -102,20 +108,20 @@ export default function Login() {
             <label className="label">Username</label>
             <input className="input" value={username} onChange={(e) => setUsername(e.target.value)} autoComplete="username" required />
           </div>
-          {hasAdmin === false && (
+          {firstRun && (
             <div>
               <label className="label">ชื่อที่แสดง</label>
               <input className="input" value={displayName} onChange={(e) => setDisplayName(e.target.value)} />
             </div>
           )}
           <div>
-            <label className="label">รหัสผ่าน {hasAdmin === false && '(อย่างน้อย 8 ตัวอักษร)'}</label>
+            <label className="label">รหัสผ่าน {firstRun && '(อย่างน้อย 8 ตัวอักษร)'}</label>
             <input
               className="input"
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              autoComplete={hasAdmin === false ? 'new-password' : 'current-password'}
+              autoComplete={firstRun ? 'new-password' : 'current-password'}
               required
             />
           </div>
@@ -167,7 +173,7 @@ export default function Login() {
 
         {err && <div className="mt-4 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{err}</div>}
         <button className="btn-primary mt-5 w-full rounded-xl py-3 text-base" disabled={busy}>
-          {busy ? 'กำลังเข้าสู่ระบบ...' : hasAdmin === false ? 'สร้าง Admin และเข้าสู่ระบบ' : 'เข้าสู่ระบบ'}
+          {busy ? 'กำลังเข้าสู่ระบบ...' : firstRun ? 'สร้าง Admin และเข้าสู่ระบบ' : 'เข้าสู่ระบบ'}
         </button>
       </form>
     </div>
